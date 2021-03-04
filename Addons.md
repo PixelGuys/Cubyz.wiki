@@ -122,9 +122,9 @@ biome files are seperated in two parts:
 Default value: `ETERNAL_DARKNESS`<br>
 Syntax Example: `type FOREST`<br>
 For a full list of available types look into the code or ask on our discord server.
-- height arguments(minimal height, average height, maximal height)<br>
+- height arguments(minimal height, maximal height)<br>
 Default value: `128`<br>
-Syntax Example: `height 120-140-256`
+Syntax Example: `height 120 to 256`
 - chance(how often this biome will generate compared to others of similar type)<br>
 Default value: `1`<br>
 Syntax Example: `chance 1`

@@ -1,2 +1,0 @@
-Build Mode is a coming project for Cubyz.  
-It will allow to transform the game into a world editor, where you can select blocks from a panel and place them in the world. If the worlds are created with "Block Scripts" enabled, you will be able to insert scripts into the blocks, like Move Up, Hide, Destroy, Show, etc. and with conditions like On Play, Each Update, etc.
